@@ -27,14 +27,14 @@ Official logos, app icons, social avatars, and banners for ROUGHNOISE.
 
 ## Colors
 
-| Token | Hex | Use |
-|---|---|---|
-| Background | `#080a0e` | Primary dark background |
-| Surface | `#0e1118` | Panels and cards |
-| Text | `#e8ecf2` | Primary text on dark backgrounds |
-| Muted | `#8a93a6` | Secondary text on dark backgrounds |
-| Accent | `#e7c27e` | Highlights and calls to action |
-| Accent deep | `#b8934f` | Accent borders and pressed states |
+| Token | Dark | Light | Use |
+|---|---|---|---|
+| Background | `#0b0d12` | `#f6f4ef` | Page background |
+| Surface | `#11141c` | `#ffffff` | Panels and cards |
+| Surface raised | `#161a24` | `#efece4` | Raised panels and hover states |
+| Text | `#e8ecf2` | `#161920` | Primary text |
+| Muted | `#8a93a6` | `#5b6373` | Secondary text |
+| Accent | `#e7c27e` | `#8a6520` | Highlights and calls to action |
 
 Display typeface: [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk).
 
