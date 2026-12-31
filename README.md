@@ -1,17 +1,17 @@
-# ROUGHNOISE Brand Kit
+# RoughNoise Brand Kit
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="svg/ROUGHNOISE_Wordmark_White.svg">
-  <img src="svg/ROUGHNOISE_Wordmark_Black.svg" alt="ROUGHNOISE" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="svg/RoughNoise_FILE_Wordmark_White.svg">
+  <img src="svg/RoughNoise_FILE_Wordmark_Black.svg" alt="RoughNoise" width="360">
 </picture>
 
-Official logos, app icons, social avatars, and banners for ROUGHNOISE.
+Official logos, app icons, social avatars, and banners for RoughNoise.
 
 ## Contents
 
 | Folder | Description |
 |---|---|
-| [`svg/`](svg) | Master vector logos: ROUGHNOISE wordmark and RN monogram, in black and white |
+| [`svg/`](svg) | Master vector logos: RoughNoise wordmark and RN monogram, in black and white |
 | [`logos/`](logos) | High-resolution transparent PNG exports of the monogram and wordmark |
 | [`icons/`](icons) | App icons (full square and rounded) and favicons in dark and light variants |
 | [`avatars/`](avatars) | Circular and square social profile avatars (1080px) in dark and light variants |
@@ -23,7 +23,7 @@ Official logos, app icons, social avatars, and banners for ROUGHNOISE.
 - Use the white variants on dark backgrounds and the black variants on light backgrounds.
 - Keep clear space around the mark of at least the height of the RN monogram on all sides.
 - Do not stretch, rotate, recolor, crop, outline, or add effects to the marks.
-- Do not use the ROUGHNOISE name or marks as your own product branding, or in a way that suggests endorsement or partnership.
+- Do not use the RoughNoise name or marks as your own product branding, or in a way that suggests endorsement or partnership.
 
 ## Colors
 
@@ -40,9 +40,9 @@ Display typeface: [Space Grotesk](https://fonts.google.com/specimen/Space+Grotes
 
 ## License and trademark
 
-The ROUGHNOISE name, logos, and brand assets are trademarks of ROUGHNOISE. All rights reserved.
+The RoughNoise name, logos, and brand assets are trademarks of RoughNoise. All rights reserved.
 
-You may use these assets to refer to ROUGHNOISE and its products, for example in articles, reviews, or partner listings, provided you follow the usage guidelines above. For any other use, contact [contact@roughnoise.com](mailto:contact@roughnoise.com).
+You may use these assets to refer to RoughNoise and its products, for example in articles, reviews, or partner listings, provided you follow the usage guidelines above. For any other use, contact [contact@roughnoise.com](mailto:contact@roughnoise.com).
 
 ## Links
 
