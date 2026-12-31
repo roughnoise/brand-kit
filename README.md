@@ -1,8 +1,8 @@
 # RoughNoise Brand Kit
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="svg/RoughNoise_FILE_Wordmark_White.svg">
-  <img src="svg/RoughNoise_FILE_Wordmark_Black.svg" alt="RoughNoise" width="360">
+  <source media="(prefers-color-scheme: dark)" srcset="svg/ROUGHNOISE_Wordmark_White.svg">
+  <img src="svg/ROUGHNOISE_Wordmark_Black.svg" alt="RoughNoise" width="360">
 </picture>
 
 Official logos, app icons, social avatars, and banners for RoughNoise.
